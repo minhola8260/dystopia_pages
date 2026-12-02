@@ -1,4 +1,4 @@
-import{a as f,j as t}from"./vendor-react-Bx4J_JDT.js";import{C as g,bg as v}from"./vendor-three-BOByGOBZ.js";import{u as x,y as h,e as M,z as b}from"./index-kXrLcwOe.js";import{a as y}from"./vendor-r3f-BFd36HGb.js";const j=`
+import{a as f,j as t}from"./vendor-react-Bx4J_JDT.js";import{C as g,bg as v}from"./vendor-three-BOByGOBZ.js";import{u as x,y as h,e as M,z as b}from"./index-CPbAj36X.js";import{a as y}from"./vendor-r3f-BFd36HGb.js";const j=`
   varying vec2 point;
   void main() {
     point = uv * 2.0 - 1.0;
