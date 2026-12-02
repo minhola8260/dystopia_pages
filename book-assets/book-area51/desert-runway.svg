@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 390" width="900" height="390">
+  <defs>
+    <pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse"><path d="M-2 2 2-2 M0 7 7 0 M5 9 9 5" stroke="currentColor" opacity=".48" stroke-width=".85"/></pattern>
+    <pattern id="grain" width="33" height="23" patternUnits="userSpaceOnUse"><path d="m3 5 4-1m12 12 3-.5m7-12 2-.4" stroke="currentColor" opacity=".15" stroke-width=".7"/></pattern>
+    <linearGradient id="ground" x2="0" y2="1"><stop stop-color="#dedcca"/><stop offset="1" stop-color="#f8f0da"/></linearGradient>
+  </defs>
+  <g color="#465446" stroke-linejoin="round" stroke-linecap="round">
+    <path fill="url(#ground)" d="M0 0h900v390H0z"/>
+    <path fill="url(#grain)" d="M0 0h900v390H0z"/>
+    <circle cx="723" cy="83" r="34" fill="#f8efce"/>
+    <g fill="none" stroke="#878b76" opacity=".7"><path d="M38 117q95-9 186-4m-99-5 77-2m414-19 71-3m47 0 96-3M57 139q132-8 245-6"/></g>
+    <path fill="#b2b5a0" d="M0 201 60 172 91 178 136 149 153 153 191 129 218 139 251 124 324 163 348 159 398 184 449 165 475 169 521 144 570 162 627 143 667 153 705 129 762 151 814 142 900 167V231H0z"/>
+    <path fill="url(#hatch)" d="m0 201 136-52-38 35 94-54-44 48 105-54-62 59 48-18-12 17 54-29 43 10-14 13 40-16 48 24-87 22zM502 174l126-31-43 29 83-19 37-24-48 45 105-23 53-9-48 31 133-6v38z"/>
+    <path d="M0 209q167-12 352-9l180-6 368 9v8l-380-5-520 13z" fill="#909781"/>
+    <path d="m0 300 469-87 79-1-478 178H0z" fill="#8f9787"/>
+    <path d="m0 303 470-89m68-1L52 390" fill="none" stroke="#465446" stroke-width="2"/>
+    <path d="m483 217-14 3-7 1 15-4zm-36 8-30 8h-6l28-7zm-65 18-55 15-13 1 57-16zm-133 35-86 25-22 2 90-25zm-168 45L0 347v-6l62-18z" fill="#e6e3ce"/>
+    <g stroke="#505e50" stroke-width="1.6"><path d="M552 201v-31l28-19 74 4 21 17v31z" fill="#c5c5ac"/><path d="m552 170 29-18 25 19 68 1-21-18-73-4" fill="#919a88"/><path d="M562 200v-26h34v27" fill="#47594e"/><path d="m607 175 56 2v22l-56-1z" fill="url(#hatch)"/><path d="M695 201v-18l18-12 43 2 17 12v17z" fill="#a0a68e"/><path d="M704 200v-15h17v15" fill="#596558"/></g>
+    <g fill="none" stroke="#717e68"><path d="M514 207h214m-71 5 163 1m-195 10 119-1M23 239l134-7m494 19 188-6M12 279l50-6"/>
+    <path d="m325 237 9-2 6 1m-11-2-3-5m8 6 4-5"/> <path d="m408 274 9-2 6 1m-11-2-3-5m8 6 4-5"/> <path d="m491 311 9-2 6 1m-11-2-3-5m8 6 4-5"/> <path d="m574 348 9-2 6 1m-11-2-3-5m8 6 4-5"/> <path d="m657 255 9-2 6 1m-11-2-3-5m8 6 4-5"/> <path d="m740 292 9-2 6 1m-11-2-3-5m8 6 4-5"/> <path d="m823 329 9-2 6 1m-11-2-3-5m8 6 4-5"/> <path d="m346 366 9-2 6 1m-11-2-3-5m8 6 4-5"/> <path d="m429 273 9-2 6 1m-11-2-3-5m8 6 4-5"/> <path d="m512 310 9-2 6 1m-11-2-3-5m8 6 4-5"/> <path d="m595 347 9-2 6 1m-11-2-3-5m8 6 4-5"/> <path d="m678 254 9-2 6 1m-11-2-3-5m8 6 4-5"/> <path d="m761 291 9-2 6 1m-11-2-3-5m8 6 4-5"/> <path d="m844 328 9-2 6 1m-11-2-3-5m8 6 4-5"/> <path d="m367 365 9-2 6 1m-11-2-3-5m8 6 4-5"/> <path d="m450 272 9-2 6 1m-11-2-3-5m8 6 4-5"/> <path d="m533 309 9-2 6 1m-11-2-3-5m8 6 4-5"/> <path d="m616 346 9-2 6 1m-11-2-3-5m8 6 4-5"/> <path d="m699 253 9-2 6 1m-11-2-3-5m8 6 4-5"/> <path d="m782 290 9-2 6 1m-11-2-3-5m8 6 4-5"/> <path d="m865 327 9-2 6 1m-11-2-3-5m8 6 4-5"/> <path d="m388 364 9-2 6 1m-11-2-3-5m8 6 4-5"/> <path d="m471 271 9-2 6 1m-11-2-3-5m8 6 4-5"/> <path d="m554 308 9-2 6 1m-11-2-3-5m8 6 4-5"/> <path d="m637 345 9-2 6 1m-11-2-3-5m8 6 4-5"/> <path d="m720 252 9-2 6 1m-11-2-3-5m8 6 4-5"/> <path d="m803 289 9-2 6 1m-11-2-3-5m8 6 4-5"/> <path d="m326 326 9-2 6 1m-11-2-3-5m8 6 4-5"/> <path d="m409 363 9-2 6 1m-11-2-3-5m8 6 4-5"/> <path d="m492 270 9-2 6 1m-11-2-3-5m8 6 4-5"/> <path d="m575 307 9-2 6 1m-11-2-3-5m8 6 4-5"/> <path d="m658 344 9-2 6 1m-11-2-3-5m8 6 4-5"/> <path d="m741 251 9-2 6 1m-11-2-3-5m8 6 4-5"/> <path d="m824 288 9-2 6 1m-11-2-3-5m8 6 4-5"/> <path d="m347 325 9-2 6 1m-11-2-3-5m8 6 4-5"/> <path d="m430 362 9-2 6 1m-11-2-3-5m8 6 4-5"/> <path d="m513 269 9-2 6 1m-11-2-3-5m8 6 4-5"/> <path d="m596 306 9-2 6 1m-11-2-3-5m8 6 4-5"/></g>
+    <path d="M18 32V18h14m836 0h14v14M18 358v14h14m836 0h14v-14" stroke="currentColor" opacity=".6" fill="none"/>
+  </g>
+</svg>

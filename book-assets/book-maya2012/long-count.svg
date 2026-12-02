@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 390" width="900" height="390">
+  <defs>
+    <pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse"><path d="M-2 2 2-2 M0 7 7 0 M5 9 9 5" stroke="currentColor" opacity=".48" stroke-width=".85"/></pattern>
+    <pattern id="grain" width="33" height="23" patternUnits="userSpaceOnUse"><path d="m3 5 4-1m12 12 3-.5m7-12 2-.4" stroke="currentColor" opacity=".15" stroke-width=".7"/></pattern>
+    <linearGradient id="ground" x2="0" y2="1"><stop stop-color="#efe1bc"/><stop offset="1" stop-color="#f9efd5"/></linearGradient>
+  </defs>
+  <g color="#344f43" stroke-linejoin="round" stroke-linecap="round">
+    <path fill="url(#ground)" d="M0 0h900v390H0z"/>
+    <path fill="url(#grain)" d="M0 0h900v390H0z"/>
+    <g font-family="'Malgun Gothic', sans-serif" text-anchor="middle">
+      <text x="450" y="99" fill="#334c40" font-family="Georgia, serif" font-size="62" letter-spacing="6">13.0.0.0.0</text>
+      <path d="M97 130h706m-706 5h706" fill="none" stroke="#907d58"/>
+      <g transform="translate(138)">
+        <path d="M-66 170h132v130H-66z" fill="#375446" stroke="#6f7960"/>
+        <text y="233" font-size="50" font-family="Georgia, serif" fill="#fcf3d9">13</text>
+        <text y="278" font-size="25" fill="#fcf3d9">박툰</text>
+        <text y="340" font-size="24" fill="#493f2d">20카툰</text>
+      </g>
+      <g transform="translate(294)">
+        <path d="M-66 170h132v130H-66z" fill="#f3e8c9" stroke="#6f7960"/>
+        <text y="233" font-size="50" font-family="Georgia, serif" fill="#344f43">0</text>
+        <text y="278" font-size="25" fill="#344f43">카툰</text>
+        <text y="340" font-size="24" fill="#493f2d">20툰</text>
+      </g>
+      <g transform="translate(450)">
+        <path d="M-66 170h132v130H-66z" fill="#f3e8c9" stroke="#6f7960"/>
+        <text y="233" font-size="50" font-family="Georgia, serif" fill="#344f43">0</text>
+        <text y="278" font-size="25" fill="#344f43">툰</text>
+        <text y="334" font-size="24" fill="#493f2d">18위날</text>
+        <text y="361" font-size="20" fill="#493f2d">360일</text>
+      </g>
+      <g transform="translate(606)">
+        <path d="M-66 170h132v130H-66z" fill="#f3e8c9" stroke="#6f7960"/>
+        <text y="233" font-size="50" font-family="Georgia, serif" fill="#344f43">0</text>
+        <text y="278" font-size="25" fill="#344f43">위날</text>
+        <text y="340" font-size="24" fill="#493f2d">20킨</text>
+      </g>
+      <g transform="translate(762)">
+        <path d="M-66 170h132v130H-66z" fill="#f3e8c9" stroke="#6f7960"/>
+        <text y="233" font-size="50" font-family="Georgia, serif" fill="#344f43">0</text>
+        <text y="278" font-size="25" fill="#344f43">킨</text>
+        <text y="340" font-size="24" fill="#493f2d">1일</text>
+      </g>
+    </g>
+    <path d="M18 32V18h14m836 0h14v14M18 358v14h14m836 0h14v-14" stroke="currentColor" opacity=".6" fill="none"/>
+  </g>
+</svg>

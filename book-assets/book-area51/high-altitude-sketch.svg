@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 390" width="900" height="390">
+  <defs>
+    <pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse"><path d="M-2 2 2-2 M0 7 7 0 M5 9 9 5" stroke="currentColor" opacity=".48" stroke-width=".85"/></pattern>
+    <pattern id="grain" width="33" height="23" patternUnits="userSpaceOnUse"><path d="m3 5 4-1m12 12 3-.5m7-12 2-.4" stroke="currentColor" opacity=".15" stroke-width=".7"/></pattern>
+    <linearGradient id="ground" x2="0" y2="1"><stop stop-color="#dedcca"/><stop offset="1" stop-color="#f8f0da"/></linearGradient>
+  </defs>
+  <g color="#465446" stroke-linejoin="round" stroke-linecap="round">
+    <path fill="url(#ground)" d="M0 0h900v390H0z"/>
+    <path fill="url(#grain)" d="M0 0h900v390H0z"/>
+    <g stroke="#879281" fill="none"><path d="M80 257 795 153M108 270l2-16m657-81 2-17" stroke-dasharray="9 8"/>
+    <path d="M112 310q155-28 278-27m108-149q118-25 221-28m-79 12 87-7m-461 182 109-7"/></g>
+    <!-- 연필로 본 비스듬한 측면 -->
+    <g stroke="#425144" stroke-width="2">
+      <path fill="#a8ad99" d="m431 206 107-129 20-5-75 136z"/>
+      <path fill="url(#hatch)" d="m442 203 99-124 13-5-83 132z"/>
+      <path fill="#777f70" d="m181 235-48-49 14-2 77 43z"/>
+      <path fill="#b5b9a5" d="m169 233 54-25 175-15 118-21q26-6 43-20l32-5q21 0 35 9 69-2 109 10l21 8q-38 16-135 24l-152 18-237 26-62-3-30-3z"/>
+      <path fill="#435448" d="m543 170 26-17 22-4q19 0 30 9z"/>
+      <path fill="#727e6e" d="M179 234q89 6 192-12l161-23 105-10 100-17q-32 17-110 23L229 242z"/>
+      <path fill="#9ea791" d="m432 202 67-7-244 135-42 9z"/>
+      <path fill="url(#hatch)" d="m471 201 24-5-241 134-32 7z"/>
+      <path fill="#838e7c" d="m219 223 45-2-90 41-20 2z"/>
+    </g>
+    <g fill="none" stroke="#5b6a59"><path d="m132 240 83 8 130-15m-122 111 42-12 104-56m170-204 18-6m30 86 8 7M512 180q12-11 29-10m74 15 37-5M190 216l-33-26"/><path d="M68 103h93m-65-9 135-5m565 135 37-2m-85 13 95-4"/></g>
+    <path d="M18 32V18h14m836 0h14v14M18 358v14h14m836 0h14v-14" stroke="currentColor" opacity=".6" fill="none"/>
+  </g>
+</svg>
