@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 390">
+  <defs>
+    <pattern id="desk" width="12" height="12" patternUnits="userSpaceOnUse"><path d="M0 12L12 0" stroke="#65786b" opacity=".14"/></pattern>
+    <pattern id="lines" width="20" height="64" patternUnits="userSpaceOnUse"><rect width="20" height="32" fill="#bfd1bc" opacity=".55"/></pattern>
+    <pattern id="holes" width="20" height="34" patternUnits="userSpaceOnUse"><circle cx="10" cy="17" r="5" fill="#465b4f"/></pattern>
+  </defs>
+  <rect width="900" height="390" fill="#354c40"/><rect width="900" height="390" fill="url(#desk)"/>
+  <g transform="translate(92 7) rotate(-3 340 175)">
+    <path d="M9 14H714V349L672 373H-29L9 349Z" fill="#20382b"/>
+    <path d="M0 0H702V328L663 360H-38L0 328Z" fill="#eceddc"/>
+    <path d="M0 328H702L663 360H-38Z" fill="#b4c2ac"/>
+    <rect x="33" width="635" height="328" fill="url(#lines)"/>
+    <rect width="22" height="328" fill="url(#holes)"/><rect x="676" width="22" height="328" fill="url(#holes)"/>
+    <g fill="none" stroke="#667a68" stroke-dasharray="4 4"><path d="M30 0V328M670 0V328M0 327H702"/></g>
+    <g font-family="monospace" fill="#344e3d">
+      <text x="67" y="44" font-size="22" letter-spacing="3">SEQ.<tspan x="240">MM / DD</tspan><tspan x="466">YY</tspan></text>
+      <g font-size="32"><text x="68" y="104">0147<tspan x="240">12 / 31</tspan><tspan x="466">97</tspan></text><text x="68" y="164">0148<tspan x="240">12 / 31</tspan><tspan x="466">98</tspan></text><text x="68" y="224">0149<tspan x="240">12 / 31</tspan><tspan x="466">99</tspan></text><text x="68" y="284">0150<tspan x="240">01 / 01</tspan><tspan x="466">__</tspan></text></g>
+    </g>
+    <path d="M503 188c-59-18-91 51-30 53 62 4 70-60 18-53-51 3-51 49-11 50 24-1 45-12 47-30" fill="none" stroke="#a64031" stroke-width="4"/>
+  </g>
+</svg>

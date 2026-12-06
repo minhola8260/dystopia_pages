@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 390">
+  <defs><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M0 24V0H24" fill="none" stroke="#bdc8b7" stroke-width="1"/></pattern></defs>
+  <rect width="900" height="390" fill="#ecedde"/><rect x="14" y="14" width="872" height="362" fill="url(#grid)"/>
+  <g fill="#d2dfca" stroke="#3b5242" stroke-width="3">
+    <path d="M110 71h277v90H110zM179 71v90m69-90v90m69-90v90"/>
+    <path d="M624 71h138v90H624zM693 71v90"/>
+  </g>
+  <g font-family="monospace" fill="#304836" text-anchor="middle">
+    <text x="248" y="51" font-size="18" letter-spacing="3">YYYY</text><text x="693" y="51" font-size="18" letter-spacing="3">YY</text>
+    <g font-size="48"><text x="145" y="134">2</text><text x="214" y="134">0</text><text x="283" y="134">0</text><text x="352" y="134">0</text></g>
+  </g>
+  <g fill="none" stroke-width="4"><path d="M397 116H535" stroke="#405c46"/><path d="m548 97 32 38m0-38-32 38" stroke="#9b4334"/>
+    <path d="M248 174v108h114m175 0h156V178m-9 13 9-15 9 15" stroke="#476955" stroke-dasharray="8 5"/>
+    <g stroke="#344d3c" fill="#c6d3bf"><rect x="362" y="217" width="176" height="121" rx="8"/><circle cx="409" cy="264" r="30"/><circle cx="491" cy="264" r="30"/></g>
+    <path d="M380 269q5 46 33 46h72q27 0 34-46" stroke="#405642"/>
+  </g>
+  <g fill="#405642"><circle cx="409" cy="264" r="8"/><circle cx="491" cy="264" r="8"/></g>
+</svg>
