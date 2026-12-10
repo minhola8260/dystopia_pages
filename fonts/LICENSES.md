@@ -1,6 +1,12 @@
 # 배포 글꼴과 라이선스
 
-세 파일은 SIL Open Font License 1.1에 따라 재배포한다. 원본에서 필요한 글리프를 추려 WOFF2로 압축하고 내부 서체 이름을 변경했다. Noto Sans KR은 가변 굵기 범위를 400~700으로 줄였다.
+네 파일은 SIL Open Font License 1.1에 따라 재배포한다. 원본에서 필요한 글리프를 추려 WOFF2로 압축하고 내부 서체 이름을 변경했다. Noto Sans KR은 가변 굵기 범위를 400~700으로 줄였다.
+
+## Cinzel
+
+`archive-title.woff2` · Copyright 2020 The Cinzel Project Authors (https://github.com/NDISCOVER/Cinzel).
+SIL OFL 1.1에 따라 DYSTOPIA에 쓰는 대문자만 추출하고 WOFF2로 압축했다.
+[공식 배포 원본](https://github.com/google/fonts/tree/main/ofl/cinzel)
 
 ## Noto Sans KR
 
