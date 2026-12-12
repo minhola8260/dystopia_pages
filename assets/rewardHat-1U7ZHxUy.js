@@ -1,4 +1,4 @@
-import{h as x}from"./rewardModel-BnMIw1hw.js";import{I as g,b0 as u,b1 as b}from"./vendor-three-D2sBy4wS.js";import"./index-B2Dko2gn.js";import"./vendor-rapier-zmEwDWyg.js";import"./vendor-react-Bx4J_JDT.js";import"./vendor-r3f-DRiXEgu9.js";import"./vendor-drei-wi_pE8vd.js";const k=`
+import{h as x}from"./rewardModel-D4jWdDtc.js";import{I as g,b0 as u,b1 as b}from"./vendor-three-D2sBy4wS.js";import"./index-c6MqE447.js";import"./vendor-rapier-zmEwDWyg.js";import"./vendor-react-Bx4J_JDT.js";import"./vendor-r3f-DRiXEgu9.js";import"./vendor-drei-wi_pE8vd.js";const k=`
   varying vec3 vMayaStone;
   varying vec3 vMayaStoneNormal;
   float mayaRoughness = 0.0;
